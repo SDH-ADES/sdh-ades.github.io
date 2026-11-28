@@ -1,3 +1,7 @@
+html {
+    scrollbar-gutter: stable;
+}
+
 body {
     font-family: "Libertinus Serif", Georgia, serif;
     background-color: #ffffff;
