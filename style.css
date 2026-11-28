@@ -1,0 +1,77 @@
+body {
+    font-family: "Libertinus Serif", Georgia, serif;
+    background-color: #ffffff;
+    color: #222222;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 25px;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.logo {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+}
+
+h1 {
+    color: #702020;
+    font-size: 38px;
+    margin-bottom: 0;
+}
+
+h2 {
+    color: #702020;
+}
+
+.subtitle {
+    font-size: 21px;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+.metadata {
+    color: #606060;
+    font-size: 15px;
+}
+
+main {
+    margin-top: 35px;
+}
+
+a {
+    color: #702020;
+}
+
+footer {
+    text-align: center;
+    border-top: 2px solid #702020;
+    margin-top: 50px;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+nav {
+    text-align: center;
+    border-bottom: 1px solid #702020;
+    padding: 15px 0;
+    line-height: 2;
+}
+
+nav a {
+    color: #702020;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 0 10px;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
