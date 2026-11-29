@@ -79,3 +79,82 @@ nav a {
 nav a:hover {
     text-decoration: underline;
 }
+
+/* Volumes and contributions */
+
+.volume {
+    border-bottom: 1px solid #702020;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+}
+
+.volume > summary {
+    color: #702020;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.article {
+    border-top: 1px solid #dddddd;
+    margin: 15px 0 15px 20px;
+    padding: 12px 0;
+}
+
+.article > summary {
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.volume > summary,
+.article > summary {
+    list-style: none;
+}
+
+.volume > summary::-webkit-details-marker,
+.article > summary::-webkit-details-marker {
+    display: none;
+}
+
+.volume > summary::before,
+.article > summary::before {
+    content: "+";
+    color: #702020;
+    display: inline-block;
+    width: 25px;
+}
+
+.volume[open] > summary::before,
+.article[open] > summary::before {
+    content: "−";
+}
+
+.article-content {
+    margin-left: 25px;
+    padding-top: 10px;
+}
+
+.article-meta {
+    color: #606060;
+    font-size: 14px;
+}
+
+.article-abstract {
+    text-align: justify;
+}
+
+.article-links {
+    margin-top: 15px;
+}
+
+.article-links a {
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.volume-status {
+    color: #606060;
+    font-size: 15px;
+    font-style: italic;
+}
